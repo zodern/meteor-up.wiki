@@ -27,7 +27,7 @@ module.exports = {
             MONGO_URL: 'mongodb://your:mongo@domain.co',
             MONGO_OPLOG_URL: 'mongodb://oplogUser:mongo@domain.co'
         },
-        ssl: {
+        ssl: { // Optional
             crt: '/fullpath/to/fullchain.pem',
             key: '/fullpath/to/privkey.pem',
             port: 443
