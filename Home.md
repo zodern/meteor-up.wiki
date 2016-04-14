@@ -13,7 +13,7 @@ module.exports = {
     },
 
     meteor: {
-        name: 'paisano-app-dev',
+        name: 'appname',
         path: '/Applications/MAMP/htdocs/paisano-app-13',
         servers: {
             one: {
